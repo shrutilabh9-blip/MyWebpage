@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Janakpur Smart News</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0; padding: 0;
+            background: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background: #005f73;
+            color: white;
+            padding: 1rem 2rem;
+            text-align: center;
+        }
+        nav {
+            background: #0a9396;
+            padding: 0.5rem 2rem;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        article {
+            flex: 3;
+            background: white;
+            padding: 1rem 2rem;
+            margin-right: 1rem;
+            box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+            min-width: 300px;
+        }
+        aside {
+            flex: 1;
+            background: white;
+            padding: 1rem 1.5rem;
+            box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+            min-width: 250px;
+        }
+        footer {
+            background: #005f73;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            margin-top: 3rem;
+        }
+        h1, h2 {
+            margin: 0.5rem 0 1rem 0;
+        }
+        .news-item {
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 1rem;
+        }
+        .news-item:last-child {
+            border-bottom: none;
+        }
+        @media (max-width: 768px) {
+            main {
+                flex-direction: column;
+            }
+            article {
+                margin-right: 0;
+                margin-bottom: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Janakpur Smart News</h1>
+        <p>ताजा समाचार, जनकपुर र आसपास क्षेत्रका लागि</p>
+    </header>
+    <nav>
+        <a href="#">घर</a>
+        <a href="#">समाचार</a>
+        <a href="#">राजनीति</a>
+        <a href="#">समाज</a>
+        <a href="#">साँस्कृतिक</a>
+        <a href="#">सम्पर्क</a>
+    </nav>
+    <main>
+        <article>
+            <h2>मुख्य समाचार</h2>
+            <div class="news-item">
+                <h3>जनकपुरमा सामाजिक कार्यक्रम सफल</h3>
+                <p>आज जनकपुरमा आयोजना गरिएको सामाजिक कार्यक्रममा हजारौंको उपस्थिति रहेको थियो...</p>
+            </div>
+            <div class="news-item">
+                <h3>स्थानीय बजारमा व्यापार वृद्धि</h3>
+                <p>मधेश क्षेत्रमा आर्थिक सक्रियताले वृद्धि पाएको छ, जसले स्थानीय व्यापारीहरुलाई उत्साहित बनाएको छ...</p>
+            </div>
+        </article>
+        <aside>
+            <h2>लोकप्रिय खबरहरू</h2>
+            <ul>
+                <li><a href="#">मौलिक मिथिला संस्कृतिको संरक्षण</a></li>
+                <li><a href="#">जनकपुरधाम विकास परियोजना</a></li>
+                <li><a href="#">ताजा राजनीतिक परिदृश्य</a></li>
+                <li><a href="#">सामाजिक अभियानहरु</a></li>
+            </ul>
+        </aside>
+    </main>
+    <footer>
+        &copy; 2025 Janakpur Smart News | सबै अधिकार सुरक्षित
+    </footer>
+</body>
+</html>
